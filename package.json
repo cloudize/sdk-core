@@ -13,7 +13,7 @@
   ],
   "description": "Cloudize SDK Core",
   "license": "MIT",
-  "version": "27.1.1",
+  "version": "27.1.2",
   "type": "commonjs",
   "engines": {
     "node": ">=26"
@@ -34,16 +34,16 @@
     "prepublishOnly": "npm run build"
   },
   "dependencies": {
-    "@cloudize/json": "^27.1.1",
-    "@cloudize/rest-client": "^27.1.1",
+    "@cloudize/json": "^27.1.2",
+    "@cloudize/rest-client": "^27.1.2",
     "object-hash": "^3.0.0"
   },
   "devDependencies": {
     "@types/jest": "^30.0.0",
-    "@types/node": "^26.6.6",
-    "@typescript-eslint/eslint-plugin": "^8.72.2",
-    "@typescript-eslint/parser": "^8.72.2",
-    "date-and-time": "^4.7.1",
+    "@types/node": "^26.6.12",
+    "@typescript-eslint/eslint-plugin": "^8.76.0",
+    "@typescript-eslint/parser": "^8.76.0",
+    "date-and-time": "^4.9.1",
     "eslint": "^8.57.1",
     "eslint-config-airbnb-base": "^15.0.0",
     "eslint-plugin-import": "^2.32.0",
